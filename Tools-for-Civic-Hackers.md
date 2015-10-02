@@ -1,3 +1,7 @@
+This page lists tools that are useful for quick proof of concept apps as well as bigger projects.
+
+(Also see Code for America page https://github.com/codeforamerica/awesome-civic)
+
 ## Mapping
 
 ### CartoDB
